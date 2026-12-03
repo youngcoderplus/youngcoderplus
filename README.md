@@ -1,53 +1,78 @@
-# Hi, I'm YoungCoder 👋
 
-**Software Developer | Backend Development Enthusiast**
+![Profile Banner](./image.png)
 
-I am a software developer with a strong foundation in HTML, CSS, and JavaScript, currently focused on backend development. I build functional web applications using Node.js, Express.js, and MySQL.
+# Hey, I'm YoungCoder 👋
 
-I enjoy solving real-world problems through technology, developing practical solutions, and continuously expanding my programming knowledge.
+**Software Developer | Backend Development | Cybersecurity**
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=youngcoderplus&color=blue&style=flat)
 
-## 🛠️ Technologies & Tools
+I'm a software developer with a strong foundation in HTML, CSS, and JavaScript, focused on building functional web applications and backend systems using Node.js, Express.js, and MySQL.
+
+I also have hands-on cybersecurity experience through practical work with Linux, network reconnaissance, information gathering, and security analysis.
+
+I enjoy identifying real-world problems and turning ideas into practical technology solutions, with an interest in building applications that are useful, reliable, and secure.
+
+## 💻 Software Development Skills
 
 **Frontend**
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript (ES6+)
 - DOM Manipulation
 - Responsive Web Design
 
 **Backend**
 - Node.js
 - Express.js
-- JavaScript (ES6+)
-- REST APIs
-- Asynchronous Programming
+- REST API Development
+- Asynchronous JavaScript
+- Promises and Async/Await
+- Error Handling
 
 **Database**
 - MySQL
 - SQL
 
-**Programming Languages**
-- JavaScript
+**Other Programming**
 - Python (Basics)
 
-**Tools**
-- Git
-- GitHub
-- VS Code
+## 🔐 Cybersecurity Skills
+
+**Operating Systems & Environment**
+- Kali Linux
+- VirtualBox
+- Linux Command Line
+
+**Network Reconnaissance & Information Gathering**
+- WHOIS
+- Nslookup
+- DNSRecon
+- WhatWeb
+- Wafw00f
+- cURL
+
+**Practical Security Analysis**
+- Network reconnaissance
+- Web technology identification
+- Web application security analysis
+- PDF encryption analysis
+- Hash extraction and analysis
+- Password recovery using John the Ripper
+
+## 🧰 Tools & Technologies
+
+- Git & GitHub
+- Visual Studio Code
+- XAMPP
 - Postman
+- Kali Linux
+- MySQL
 
-## 🎯 Current Focus
+## 🚀 What I Do
 
-- Strengthening my backend development skills.
-- Building applications with Node.js and Express.js.
-- Improving database design and management.
-- Learning and applying web security principles.
-- Exploring ways to solve real-world problems through technology.
+I build technology solutions by combining software development, backend engineering, and security knowledge.
 
-## 🚀 My Goal
+My goal is to create practical, reliable, and secure applications that address real-world problems.
 
-To build useful, secure, and scalable technology solutions that solve real problems.
-
-**Always learning. Always building.**
+**Identify Problems. Build Solutions. Make an Impact.**
