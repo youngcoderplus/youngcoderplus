@@ -1,5 +1,5 @@
 
-![Profile Banner](./image.png)
+![Profile Banner](./image.gif)
 
 # Hey, I'm YoungCoder 👋
 
